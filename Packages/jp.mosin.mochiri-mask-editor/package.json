@@ -1,7 +1,7 @@
 {
   "name": "jp.mosin.mochiri-mask-editor",
   "displayName": "Mochiri Mask Editor（もっちりマスク編集）",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "unity": "2022.3",
   "description": "3Dビューとマスクのどちらからでも位置を選び、もっちりの沈み込みと範囲を調整してPNGに書き出せます。押し込みのプレビューには、ちょい足しlilToonの対応シェーダーが必要です。",
   "author": {

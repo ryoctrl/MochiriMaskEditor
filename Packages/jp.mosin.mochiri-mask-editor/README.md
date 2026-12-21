@@ -6,7 +6,7 @@ Unityでアバターの肌をクリックして、指で押したときの沈み
 
 1. VCC または ALCOM に [ryoctrl VPM](https://vpm.mosin.jp/) を追加します。登録用URLは `https://vpm.mosin.jp/index.json` です。
 2. プロジェクトのパッケージ一覧から **Mochiri Mask Editor**（`jp.mosin.mochiri-mask-editor`）を追加します。
-3. Unityでシーンを開き、Hierarchyで素体のメッシュを選んで **Tools → Mochiri Mask Editor** を開きます。
+3. Unityでシーンを開き、Hierarchyで素体のメッシュを選んで **Tools → ryoctrl → Mochiri Mask Editor** を開きます。
 
 Unity 2022.3 の Edit Mode 用です。アバター、テクスチャ、シェーダーは同梱していません。押し込み表示には **ちょい足しlilToon** と対応するlilToonマテリアルが必要です。PCSS4VRCとの併用には対応シェーダーも導入してください。VRChatでのもっちり機能はPC向けで、対応するVRChat SDK Avatars（3.10.6以降）が必要です。
 

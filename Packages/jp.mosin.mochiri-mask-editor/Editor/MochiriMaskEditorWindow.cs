@@ -42,7 +42,7 @@ namespace Mosin.MochiriMask
         [NonSerialized] int drag, mouseId;
         [NonSerialized] Vector3[] ring = new Vector3[65];
 
-        [MenuItem("Tools/Mochiri Mask Editor")]
+        [MenuItem("Tools/ryoctrl/Mochiri Mask Editor")]
         public static void Open()
         {
             var w = GetWindow<MochiriMaskEditorWindow>(Title);
