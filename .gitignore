@@ -1,0 +1,11 @@
+*.csproj
+*.sln
+*.zip
+*.unitypackage
+Library/
+Temp/
+Logs/
+UserSettings/
+.vs/
+.vscode/
+.DS_Store

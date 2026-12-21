@@ -1,0 +1,16 @@
+{
+  "name": "jp.mosin.mochiri-mask-editor",
+  "displayName": "Mochiri Mask Editor（もっちりマスク編集）",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "3Dビューとマスクのどちらからでも位置を選び、もっちりの沈み込みと範囲を調整してPNGに書き出せます。押し込みのプレビューには、ちょい足しlilToonの対応シェーダーが必要です。",
+  "author": {
+    "name": "ryoctrl",
+    "url": "https://github.com/ryoctrl"
+  },
+  "license": "MIT",
+  "licensesUrl": "https://github.com/ryoctrl/MochiriMaskEditor/blob/main/LICENSE",
+  "documentationUrl": "https://github.com/ryoctrl/MochiriMaskEditor#readme",
+  "changelogUrl": "https://github.com/ryoctrl/MochiriMaskEditor/releases",
+  "vpmDependencies": {}
+}

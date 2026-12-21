@@ -1,0 +1,13 @@
+{
+  "name": "Mosin.MochiriMask.Editor",
+  "rootNamespace": "Mosin.MochiriMask",
+  "references": [],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "allowUnsafeCode": false,
+  "noEngineReferences": false
+}

@@ -1,0 +1,30 @@
+name: Build Release
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: Packages/jp.mosin.mochiri-mask-editor
+        run: |
+          set -eu
+          version=$(jq -er '.version' package.json)
+          archive="jp.mosin.mochiri-mask-editor-$version.zip"
+          zip -rq "$RUNNER_TEMP/$archive" .
+          unzip -tq "$RUNNER_TEMP/$archive"
+          gh release create "$version" "$RUNNER_TEMP/$archive" package.json --target "$GITHUB_SHA" --title "$version" --generate-notes
+      - name: Refresh VPM listing if configured
+        env:
+          GH_TOKEN: ${{ secrets.LISTING_DISPATCH_TOKEN }}
+        run: |
+          if [ -n "$GH_TOKEN" ]; then
+            gh workflow run build-listing.yml -R ryoctrl/vpm-listing --ref main
+          else
+            echo "Run Build Repo Listing in ryoctrl/vpm-listing to refresh the public index."
+          fi
